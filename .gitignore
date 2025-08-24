@@ -1,0 +1,45 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de configuração sensíveis
+config.php
+*.env
+
+# Arquivos de log
+*.log
+logs/
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+
+# Arquivos de upload
+uploads/
+storage/
+
+# Arquivos de backup
+*.sql
+*.zip
+*.tar.gz
+
+# Dependências
+vendor/
+node_modules/
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos de cache
+cache/
+*.cache
+
+# Arquivos de sessão
+sessions/
+
+# Arquivos de configuração do servidor
+.htaccess
